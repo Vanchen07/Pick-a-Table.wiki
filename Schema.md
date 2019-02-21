@@ -12,6 +12,9 @@
 | dress_code      | string    |                          |
 | neighborhood_id | string    | null: false, foreign key |
 
+* neighborhood_id references neighborhoods
+* index on neighborhood_id
+
 # Neighborhood
 | column Name | data type | details                  |
 |-------------|-----------|--------------------------|
@@ -31,6 +34,11 @@
 | restaurant_id | integer   | null: false, foreign key |
 | cuisine_id    | integer   | null: false, foreign key |
 
+* restaurant_id references restaurants
+* index on restaurant_id
+* cuisine_id references cuisines
+* index on cuisine_id
+
 # OperationHour
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
@@ -39,6 +47,9 @@
 | opening_hour  | integer   |                          |
 | closing_hour  | integer   |                          |
 | restaurant_id | integer   | null: false, foreign key |
+
+* restaurant_id references restaurants
+* index on restaurant_id
 
 # ReservationTimeSlot
 | column Name   | data type | details                  |
@@ -50,6 +61,9 @@
 | user_id       | integer   | null:false, foreign key  |
 | restaurant_id | integer   | null: false, foreign key |
 
+* user_id references users
+* index on user_id
+
 # Review
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
@@ -58,6 +72,11 @@
 | review_body   | text      |                          |
 | user_id       | integer   | null:false, foreign key  |
 | restaurant_id | integer   | null: false, foreign key |
+
+* user_id references users
+* index on user_id
+* restaurant_id references restaurants
+* index on restaurant_id
 
 # User
 | column Name     | data type | details                  |
