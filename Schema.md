@@ -17,3 +17,56 @@
 |-------------|-----------|--------------------------|
 | id          | integer   | null: false, primary key |
 | name        | string    | null: false              |
+
+# Cuisine
+| column Name | data type | details                  |
+|-------------|-----------|--------------------------|
+| id          | integer   | null: false, primary key |
+| name        | string    | null: false              |
+
+#RestaurantCuisine
+| column Name   | data type | details                  |
+|---------------|-----------|--------------------------|
+| id            | integer   | null: false, primary key |
+| restaurant_id | integer   | null: false, foreign key |
+| cuisine_id    | integer   | null: false, foreign key |
+
+# OperationHour
+| column Name   | data type | details                  |
+|---------------|-----------|--------------------------|
+| id            | integer   | null: false, primary key |
+| day_of_week   | integer   |                          |
+| opening_hour  | integer   |                          |
+| closing_hour  | integer   |                          |
+| restaurant_id | integer   | null: false, foreign key |
+
+# ReservationTimeSlot
+| column Name   | data type | details                  |
+|---------------|-----------|--------------------------|
+| id            | integer   | null: false, primary key |
+| start_time    | integer   |                          |
+| end_time      | integer   |                          |
+| party_size    | integer   | null: false              |
+| user_id       | integer   | null:false, foreign key  |
+| restaurant_id | integer   | null: false, foreign key |
+
+# Review
+| column Name   | data type | details                  |
+|---------------|-----------|--------------------------|
+| id            | integer   | null: false, primary key |
+| rating        | integer   |                          |
+| review_body   | text      |                          |
+| user_id       | integer   | null:false, foreign key  |
+| restaurant_id | integer   | null: false, foreign key |
+
+# User
+| column Name     | data type | details                  |
+|-----------------|-----------|--------------------------|
+| id              | integer   | null: false, primary key |
+| name            | string    | null: false              |
+| email           | string    | null: false              |
+| password_digest | string    | null:false               |
+| session_token   | string    | null: false              |
+
+* index on username, unique: true
+* index on session_token, unique: true
