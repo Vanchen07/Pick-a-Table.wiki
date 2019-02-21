@@ -4,135 +4,103 @@
     restaurants: {
       1: {
         id: 1,
-        name: "",
-        price_range: ,
-        description: "",
-        address: "",
-        website: "",
-        phone_number: "",
-        dining_style: "",
-        dress_code: "",
-        neighborhood_id: ""
+        name: "Garden Restaurant",
+        price_range: 1,
+        description: "French",
+        address: "123 Grovey St. San Francisco, CA 94102",
+        website: "http://www.Gardenrestaurant.com/",
+        phone_number: "415 111-5555",
+        dining_style: "Casual Dining",
+        dress_code: "Casual",
+        neighborhood_id: "1"
       },
       2: {
         id: 2,
-        name: "",
-        price_range: ,
-        description: "",
-        address: "",
-        website: "",
-        phone_number: "",
-        dining_style: "",
-        dress_code: "",
-        neighborhood_id: ""
-      },
-      3: {
-        id: 3,
-        name: "",
-        price_range: ,
-        description: "",
-        address: "",
-        website: "",
-        phone_number: "",
-        dining_style: "",
-        dress_code: "",
-        neighborhood_id: ""
+        name: "Maple",
+        price_range: 4,
+        description: "American",
+        address: "2444 Random Way San Francisco, CA 94106",
+        website: "http://www.Maplerest.com/",
+        phone_number: "415 222-3304",
+        dining_style: "Fine Dining",
+        dress_code: "Business Casual",
+        neighborhood_id: "4"
       }
     },
     neighborhoods: {
-      11: {
-        id: 11,
-        name: "" 
+      1: {
+        id: 1,
+        name: "Mission" 
       },
-      25: {
-        id: 25,
-        name: ""
+      2: {
+        id: 2,
+        name: "SOMA"
       }
     },
-   cuisines: {
-      11: {
-        id: 11,
-        name: "" 
+    cuisines: {
+      1: {
+        id: 1,
+        name: "American" 
       },
-      25: {
-        id: 25,
-        name: ""
+      2: {
+        id: 5,
+        name: "Italian"
       }
     },
-   restaurant_cuisines: {
-      11: {
-        id: 11,
-        restaurant_id:  
+    restaurant_cuisines: {
+      1: {
+        id: 1,
+        restaurant_id: 3  
       },
-      25: {
-        id: 25,
-        restaurant_id:
-      }
-    },
-    operation_hours: {
-      11: {
-        id: 11,
-        day_of_week: ,
-        opening_hour: ,
-        closing_hour: ,
-        restaurant_id: 
-      },
-      25: {
-        id: 25,
-        day_of_week: ,
-        opening_hour: ,
-        closing_hour: ,
-        restaurant_id:
+      2: {
+        id: 2,
+        restaurant_id: 5
       }
     },
     reservation_time_slots: {
-      11: {
-        id: 11,
-        start_time: ,
-        end_time: ,
-        party_size: ,
-        user_id: ,
-        restaurant_id: 
+      1: {
+        id: 1,
+        start_time: 6,
+        end_time: 7,
+        party_size: 2,
+        user_id: 6,
+        restaurant_id: 4 
       },
-      25: {
-        id: 25,
-        start_time: ,
-        end_time: ,
-        party_size: ,
-        user_id: ,
-        restaurant_id:
+      2: {
+        id: 2,
+        start_time: 7,
+        end_time: 8,
+        party_size: 4,
+        user_id: 2,
+        restaurant_id: 1
       }
     },
     reviews: {
-      11: {
-        id: 11,
-        rating: ,
-        review_body: ,
-        user_id: ,
-        restaurant_id: 
+      1: {
+        id: 1,
+        rating: 3,
+        review_body: "food was mediocre",
+        user_id: 2,
+        restaurant_id: 4 
       },
-      25: {
-        id: 25,
-        rating: ,
-        review_body: ,
-        user_id: ,
-        restaurant_id: 
+      2: {
+        id: 2,
+        rating: 4,
+        review_body: "ambience was good",
+        user_id: 7,
+        restaurant_id: 8
       }
     },
     users: {
-      11: {
-        id: 11,
-        name: ,
-        email: ,
-        password_digest: ,
-        session_token: 
+      1: {
+        id: 1,
+        name: "vanessa",
+        email: "vanessa@vanessa.com",
       },
-      25: {
-        id: 25,
-        rating: ,
-        review_body: ,
-        user_id: ,
-        restaurant_id: 
+      2: {
+        id: 2,
+        name: "john",
+        email: "johndoe@johndoe.com"
       }
     }
   },
@@ -141,7 +109,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reservationForm: ["reservation time slot cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
