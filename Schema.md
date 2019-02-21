@@ -1,3 +1,4 @@
+```js
 # Restaurant
 | column Name     | data type | details                  |
 |-----------------|-----------|--------------------------|
@@ -11,3 +12,5 @@
 | dining_style    | string    |                          |
 | dress_code      | string    |                          |
 | neighborhood_id | string    | null: false, foreign key |
+
+```
