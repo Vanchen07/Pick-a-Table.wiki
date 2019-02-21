@@ -10,7 +10,7 @@
 | phone_number    | string    | null: false              |
 | dining_style    | string    |                          |
 | dress_code      | string    |                          |
-| neighborhood_id | string    | null: false, foreign key |
+| neighborhood_id | integer   | null: false, foreign key |
 
 * neighborhood_id references neighborhoods
 * index on neighborhood_id
