@@ -1,4 +1,4 @@
-restaurant
+# Restaurant
 | column Name     | data type | details                  |
 |-----------------|-----------|--------------------------|
 | id              | integer   | null: false, primary key |
