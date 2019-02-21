@@ -1,7 +1,6 @@
-
-| Restaurant      |           |                          |
-|-----------------|-----------|--------------------------|
+restaurant
 | column Name     | data type | details                  |
+|-----------------|-----------|--------------------------|
 | id              | integer   | null: false, primary key |
 | name            | string    | null: false              |
 | price_range     | integer   | null: false              |
