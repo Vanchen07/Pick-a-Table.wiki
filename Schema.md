@@ -24,7 +24,7 @@
 | id          | integer   | null: false, primary key |
 | name        | string    | null: false              |
 
-#RestaurantCuisine
+# RestaurantCuisine
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
 | id            | integer   | null: false, primary key |
