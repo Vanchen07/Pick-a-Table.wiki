@@ -11,3 +11,9 @@
 | dining_style    | string    |                          |
 | dress_code      | string    |                          |
 | neighborhood_id | string    | null: false, foreign key |
+
+# Neighborhood
+| column Name | data type | details                  |
+|-------------|-----------|--------------------------|
+| id          | integer   | null: false, primary key |
+| name        | string    | null: false              |
