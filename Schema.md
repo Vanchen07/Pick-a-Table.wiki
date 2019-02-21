@@ -1,4 +1,4 @@
-# Restaurant
+# Restaurants
 | column Name     | data type | details                  |
 |-----------------|-----------|--------------------------|
 | id              | integer   | null: false, primary key |
@@ -15,19 +15,19 @@
 * neighborhood_id references neighborhoods
 * index on neighborhood_id
 
-# Neighborhood
+# Neighborhoods
 | column Name | data type | details                  |
 |-------------|-----------|--------------------------|
 | id          | integer   | null: false, primary key |
 | name        | string    | null: false              |
 
-# Cuisine
+# Cuisines
 | column Name | data type | details                  |
 |-------------|-----------|--------------------------|
 | id          | integer   | null: false, primary key |
 | name        | string    | null: false              |
 
-# RestaurantCuisine
+# RestaurantCuisines
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
 | id            | integer   | null: false, primary key |
@@ -39,7 +39,7 @@
 * cuisine_id references cuisines
 * index on cuisine_id
 
-# OperationHour
+# OperationHours
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
 | id            | integer   | null: false, primary key |
@@ -51,7 +51,7 @@
 * restaurant_id references restaurants
 * index on restaurant_id
 
-# ReservationTimeSlot
+# ReservationTimeSlots
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
 | id            | integer   | null: false, primary key |
@@ -64,7 +64,7 @@
 * user_id references users
 * index on user_id
 
-# Review
+# Reviews
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
 | id            | integer   | null: false, primary key |
@@ -78,7 +78,7 @@
 * restaurant_id references restaurants
 * index on restaurant_id
 
-# User
+# Users
 | column Name     | data type | details                  |
 |-----------------|-----------|--------------------------|
 | id              | integer   | null: false, primary key |
