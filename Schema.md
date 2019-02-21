@@ -1,5 +1,5 @@
-```js
 # Restaurant
+```js
 | column Name     | data type | details                  |
 |-----------------|-----------|--------------------------|
 | id              | integer   | null: false, primary key |
