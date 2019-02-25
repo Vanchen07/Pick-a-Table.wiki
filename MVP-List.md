@@ -16,5 +16,5 @@ Pick-a-Table, an OpenTable clone, is a booking application that allows users to 
 ### 5. Ratings and Reviews (, 1 day)
 * Logged in users can rate and write reviews
 ### 6. Favorites (, 1 day)
-Users can favorite restaurants
+* Users can favorite restaurants
 ### 7. Production README (, 0.5 days)
