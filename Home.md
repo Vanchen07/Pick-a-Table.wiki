@@ -1,4 +1,6 @@
-Welcome to the Full-Stack wiki!
+Welcome to the Pick-a-Table wiki!
+
+* [Pick-a-Table Live!](https://github.com/Vanchen07/Full-Stack/wiki)
 
 # Full-Stack Design Documents
 
