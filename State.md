@@ -57,6 +57,22 @@
         restaurantId: 5
       }
     },
+    operationHours: {
+      1: {
+        id: 1,
+        dayOfWeek: 6,
+        openingHour: 12:00,
+        closingHour: 23:00,
+        restaurantId: 4 
+      },
+      2: {
+        id: 2,
+        dayOfWeek: 6,
+        openingHour: 9:00,
+        closingHour: 21:00,
+        restaurantId: 1
+      }
+    },
     reservationTimeSlots: {
       1: {
         id: 1,
@@ -95,11 +111,13 @@
       1: {
         id: 1,
         name: "vanessa",
+        username: "vanessa123"
         email: "vanessa@vanessa.com",
       },
       2: {
         id: 2,
         name: "john",
+        username: "john123"
         email: "johndoe@johndoe.com"
       }
     }
