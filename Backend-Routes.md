@@ -19,6 +19,7 @@
 * `GET /api/cuisines` - returns cuisines
 ### `reservationTimeSlots`
 * `GET /api/reservationTimeSlots` - returns reservation time slots
+* `POST /api/reservationTimeSlots` - create a reservation time slot
 * `GET /api/reservationTimeSlots/:id` - returns a reservation time slot
 * `PATCH /api/reservationTimeSlots/:id` - edit a reservation time slot
 ### `reviews`
