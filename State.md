@@ -12,7 +12,8 @@
         phoneNumber: "415 111-5555",
         diningStyle: "Casual Dining",
         dressCode: "Casual",
-        neighborhoodId: "1"
+        neighborhoodId: "1",
+        cuisineId: 4
       },
       2: {
         id: 2,
@@ -24,7 +25,8 @@
         phoneNumber: "415 222-3304",
         diningStyle: "Fine Dining",
         dressCode: "Business Casual",
-        neighborhoodId: "4"
+        neighborhoodId: "4",
+        cuisineId: 2
       }
     },
     neighborhoods: {
@@ -47,16 +49,6 @@
         name: "Italian"
       }
     },
-    restaurantCuisines: {
-      1: {
-        id: 1,
-        restaurantId: 3  
-      },
-      2: {
-        id: 2,
-        restaurantId: 5
-      }
-    },
     operationHours: {
       1: {
         id: 1,
@@ -73,22 +65,30 @@
         restaurantId: 1
       }
     },
-    reservationTimeSlots: {
+    reservations: {
       1: {
         id: 1,
-        startTime: 6,
-        endTime: 7,
         partySize: 2,
         userId: 6,
-        restaurantId: 4 
+        restaurantId: 4,
+        timeSlotId: 5 
       },
       2: {
         id: 2,
-        startTime: 7,
-        endTime: 8,
         partySize: 4,
         userId: 2,
-        restaurantId: 1
+        restaurantId: 1,
+        timeSlotId: 1
+      }
+    },
+    timeSlots: {
+      1: {
+        id: 1,
+        startTime: 6:00  
+      },
+      2: {
+        id: 2,
+        startTime: 5:00
       }
     },
     reviews: {
