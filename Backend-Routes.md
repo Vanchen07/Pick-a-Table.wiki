@@ -17,11 +17,13 @@
 * `GET /api/neighborhoods` - returns neighborhoods
 ### `cuisines`
 * `GET /api/cuisines` - returns cuisines
-### `reservationTimeSlots`
-* `GET /api/reservationTimeSlots` - returns reservation time slots
-* `POST /api/reservationTimeSlots` - create a reservation time slot
-* `GET /api/reservationTimeSlots/:id` - returns a reservation time slot
-* `PATCH /api/reservationTimeSlots/:id` - edit a reservation time slot
+### `reservations`
+* `GET /api/reservations` - returns reservations
+* `POST /api/reservations` - create a reservation
+* `GET /api/reservations/:id` - returns a reservation
+* `PATCH /api/reservations/:id` - edit a reservation
+### `time_slots`
+* `GET /api/time_slots` - returns time_slots
 ### `reviews`
 * `GET /api/reviews` - returns reviews
 * `GET /api/reviews/:id` - returns a review
