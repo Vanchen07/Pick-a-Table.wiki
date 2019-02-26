@@ -56,8 +56,8 @@
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
 | `id`            | integer   | not null, primary key |
-| `start_time`    | integer   |                          |
-| `end_time`      | integer   |                          |
+| `start_time`    | time   |                          |
+| `end_time`      | time   |                          |
 | `party_size`    | integer   | not null              |
 | `user_id`       | integer   | not null, indexed, foreign key  |
 | `restaurant_id` | integer   | not null, indexed, foreign key |
