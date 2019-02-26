@@ -22,8 +22,9 @@
 * `POST /api/reservations` - create a reservation
 * `GET /api/reservations/:id` - returns a reservation
 * `PATCH /api/reservations/:id` - edit a reservation
+* `DELETE /api/reservations/:id` - remove a reservation
 ### `time_slots`
-* `GET /api/time_slots` - returns time_slots
+* `GET /api/time_slots` - returns time slots
 ### `reviews`
 * `GET /api/reviews` - returns reviews
 * `GET /api/reviews/:id` - returns a review
