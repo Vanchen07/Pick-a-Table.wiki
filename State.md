@@ -47,7 +47,7 @@
         name: "Italian"
       }
     },
-    restaurant_cuisines: {
+    restaurantCuisines: {
       1: {
         id: 1,
         restaurantId: 3  
