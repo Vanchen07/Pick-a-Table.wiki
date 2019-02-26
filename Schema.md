@@ -40,19 +40,19 @@
 * cuisine_id references cuisines
 * index on cuisine_id
 
-## OperationHours
+## `OperationHours`
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
 | `id`            | integer   | not null, primary key |
 | `day_of_week`   | integer   |                          |
-| `opening_hour`  | integer   |                          |
-| `closing_hour`  | integer   |                          |
+| `opening_hour`  | time   |                          |
+| `closing_hour`  | time   |                          |
 | `restaurant_id` | integer   | not null, indexed, foreign key |
 
 * restaurant_id references restaurants
 * index on restaurant_id
 
-## ReservationTimeSlots
+## `ReservationTimeSlots`
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
 | `id`            | integer   | not null, primary key |
@@ -67,7 +67,7 @@
 * restaurant_id references restaurants
 * index on restaurant_id
 
-## Reviews
+## `Reviews`
 | column Name   | data type | details                  |
 |---------------|-----------|--------------------------|
 | `id`            | integer   | not null, primary key |
@@ -81,7 +81,7 @@
 * restaurant_id references restaurants
 * index on restaurant_id
 
-## Users
+## `Users`
 | column Name     | data type | details                  |
 |-----------------|-----------|--------------------------|
 | `id`              | integer   | not null, primary key |
