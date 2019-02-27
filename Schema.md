@@ -15,9 +15,7 @@
 | `cuisine_id` | integer   | not null, indexed, foreign key |
 
 * `neighborhood_id` references neighborhoods
-* index on `neighborhood_id`
 * `cuisine_id` references cuisines
-* index on `cuisine_id`
 
 ## `neighborhoods`
 | column Name | data type | details                  |
@@ -41,7 +39,6 @@
 | `restaurant_id` | integer   | not null, indexed, foreign key |
 
 * `restaurant_id` references restaurants
-* index on `restaurant_id`
 
 ## `reservations`
 | column Name   | data type | details                  |
@@ -53,11 +50,8 @@
 | `time_slot_id`      | time   | not null, indexed, foreign key                         |
 
 * `user_id` references users
-* index on `user_id`
 * `restaurant_id` references restaurants
-* index on `restaurant_id`
 * `time_slot_id` references time_slots
-* index on `time_slot_id`
 
 ## `time_slots`
 | column Name   | data type | details                  |
@@ -75,9 +69,7 @@
 | `restaurant_id` | integer   | not null, indexed, foreign key |
 
 * `user_id` references users
-* index on `user_id`
 * `restaurant_id` references restaurants
-* index on `restaurant_id`
 
 ## `users`
 | column Name     | data type | details                  |
@@ -88,7 +80,3 @@
 | `email`           | string    | not null, indexed, unique              |
 | `password_digest` | string    | not null               |
 | `session_token`   | string    | not null, indexed, unique              |
-
-* index on `username`, unique: true
-* index on `email`, unique: true
-* index on `session_token`, unique: true
