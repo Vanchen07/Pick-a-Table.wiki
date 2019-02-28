@@ -110,14 +110,14 @@
     users: {
       1: {
         id: 1,
-        name: "vanessa",
-        username: "vanessa123"
+        firstName: "vanessa",
+        lastName: "abc"
         email: "vanessa@vanessa.com",
       },
       2: {
         id: 2,
-        name: "john",
-        username: "john123"
+        firstName: "john",
+        lastName: "doe"
         email: "johndoe@johndoe.com"
       }
     }
