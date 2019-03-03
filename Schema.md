@@ -11,6 +11,8 @@
 | `phone_number`    | string    | not null              |
 | `dining_style`    | string    |                          |
 | `dress_code`      | string    |                          |
+| `opening_hour`      | time    |                          |
+| `closing_hour`      | time    |                          |
 | `neighborhood_id` | integer   | not null, indexed, foreign key |
 | `cuisine_id` | integer   | not null, indexed, foreign key |
 
@@ -28,15 +30,6 @@
 |-------------|-----------|--------------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null              |
-
-## `operation_hours`
-| column Name   | data type | details                  |
-|---------------|-----------|--------------------------|
-| `id`            | integer   | not null, primary key |
-| `day_of_week`   | integer   |                          |
-| `opening_hour`  | time   |                          |
-| `closing_hour`  | time   |                          |
-| `restaurant_id` | integer   | not null, indexed, foreign key |
 
 * `restaurant_id` references restaurants
 
