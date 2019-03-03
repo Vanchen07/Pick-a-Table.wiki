@@ -12,6 +12,8 @@
         phoneNumber: "415 111-5555",
         diningStyle: "Casual Dining",
         dressCode: "Casual",
+        openingHour: 11:30,
+        closingHour: 21:00,
         neighborhoodId: "1",
         cuisineId: 4
       },
@@ -25,6 +27,8 @@
         phoneNumber: "415 222-3304",
         diningStyle: "Fine Dining",
         dressCode: "Business Casual",
+        openingHour: 17:30,
+        closingHour: 23:30,
         neighborhoodId: "4",
         cuisineId: 2
       }
@@ -47,22 +51,6 @@
       2: {
         id: 5,
         name: "Italian"
-      }
-    },
-    operationHours: {
-      1: {
-        id: 1,
-        dayOfWeek: 6,
-        openingHour: 12:00,
-        closingHour: 23:00,
-        restaurantId: 4 
-      },
-      2: {
-        id: 2,
-        dayOfWeek: 6,
-        openingHour: 9:00,
-        closingHour: 21:00,
-        restaurantId: 1
       }
     },
     reservations: {
