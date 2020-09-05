@@ -1,4 +1,4 @@
-Welcome to the Pick-a-Table wiki!
+Welcome to the Pick-a-Table wiki! Pick-a-Table is a project inspired by OpenTable.
 
 # Pick-a-Table Design Documents
 
