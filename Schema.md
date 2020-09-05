@@ -52,7 +52,7 @@
 |---------------|-----------|--------------------------|
 | `id`            | integer   | not null, primary key |
 | `start_time`    | time   |                          |
-| `restaurant_id` | integer | |
+| `restaurant_id` | integer | not null, foreign key |
 
 * `restaurant_id` references restaurants
 
