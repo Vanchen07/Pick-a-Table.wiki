@@ -38,6 +38,7 @@
 |---------------|-----------|--------------------------|
 | `id`            | integer   | not null, primary key |
 | `party_size`    | integer   | not null              |
+| `date` | date | not null|
 | `user_id`       | integer   | not null, indexed, foreign key  |
 | `restaurant_id` | integer   | not null, indexed, foreign key |
 | `time_slot_id`      | time   | not null, indexed, foreign key                         |
@@ -51,6 +52,9 @@
 |---------------|-----------|--------------------------|
 | `id`            | integer   | not null, primary key |
 | `start_time`    | time   |                          |
+| `restaurant_id` | integer | |
+
+* `restaurant_id` references restaurants
 
 ## `reviews`
 | column Name   | data type | details                  |
