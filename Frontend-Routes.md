@@ -16,3 +16,7 @@ The following routes, defined in App, will render components between NavBar and 
   + `SearchPage`
 - `/:restaurantName`
   + `RestaurantShow`
+- `/reservations`
+  + `ReservationContainer`
+- `/reservations/:id`
+  + `ReservationShow`
